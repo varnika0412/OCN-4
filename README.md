@@ -142,9 +142,8 @@ print("Channel spacings: 0.2, 0.8, 1.6 nm")
 
 
 ## Output
-<img width="691" height="393" alt="image" src="https://github.com/user-attachments/assets/5a80a233-e060-48c4-add7-a89b279e41ef" />
-<img width="691" height="393" alt="image" src="https://github.com/user-attachments/assets/58a640e9-6ea5-4309-b94c-2eec55e3e423" />
-<img width="691" height="393" alt="image" src="https://github.com/user-attachments/assets/4d8483ae-1b90-4d4c-bdc1-9d446f7ffcdf" />
+<img width="986" height="1600" alt="image" src="https://github.com/user-attachments/assets/bce698be-9df8-465a-bcbf-a11d6daf1070" />
+<img width="1549" height="1600" alt="image" src="https://github.com/user-attachments/assets/5e34177c-047f-42e3-b83a-eb2a4aa6a331" />
 
 
 
